@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="coder.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+</head>
+<body>
+    <!-- Intro text -->
+    <div>
+        <p id="introText">
+        You finally made it! such a slowpoke 😘<br>
+        here is a small gift for the best girlfriend in the world.<br>
+        Please enter the code to receive it
+        </p>
+    </div>
+
+    <!-- Button -->
+    <div class="button-container">
+    <input type="text" id="codeInput" placeholder="Enter your code:">
+    <button id="playButton">Proceed</button>
+    </div>
+
+    <!-- Volume slider -->
+    <div class="slider-container">
+        
+    </div>
+
+    <!-- Audio -->
+    <audio id="birthdayAudio" loop>
+        <source src="melove.mp3" type="audio/mpeg">
+        <source src="melove.ogg" type="audio/ogg">
+    </audio>
+    <!-- Hidden content -->
+    <div id="hiddencontent">
+        <picture class="drawing">
+            <img src="drawing.png" alt="Birthday Drawing">
+        </picture>
+
+        <h1 class="greeting">Happy Birthday!</h1>
+
+        <div class="paragraph">
+    <p>
+        I want you to know that you are my favorite person in the whole world.
+        I'm super lucky to have you 😭💕.
+    </p>
+
+    <p>Also, today is our two‑month celebration!</p>
+
+    <h3>I love you more than anything.</h3>
+
+    <p>
+        I hope your birthday is going great and you're happy.<br>
+        I can’t wait to celebrate many more with you.
+    </p>
+
+    <h3>no matter how old you are, you'll forever be my baby.</h3>
+    </div>
+
+    </div>
+</body>
+
+<style>
+.paragraph p, 
+.paragraph h3 {
+    margin: 0;         /* remove default margin */
+    padding: 0;        /* remove any default padding */
+}
+
+.paragraph p + p {
+    margin-top: 5px;   /* small space between paragraphs */
+}
+
+.paragraph h3 {
+    margin-top: 10px;  /* small space above h3 */
+    margin-bottom: 5px;
+}
+</style>
+</html>
